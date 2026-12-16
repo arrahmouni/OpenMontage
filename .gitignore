@@ -116,3 +116,10 @@ pytest-of-*/
 
 # GFPGAN/facexlib download face-detection weights to ./gfpgan/weights at runtime
 gfpgan/
+
+# Şam Turizm local media (never commit large media)
+footage/**
+!footage/README.md
+!footage/SOURCES.csv
+voiceover/**
+!voiceover/README.md

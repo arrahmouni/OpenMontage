@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Şam Turizm — دليل الهوية البصرية</title>
+<link rel="stylesheet" href="colors/colors.css">
+<style>
+  @font-face { font-family: 'Cairo'; src: local('Cairo'), url('fonts/arabic/Cairo[slnt,wght].ttf') format('truetype'); font-weight: 200 1000; }
+  @font-face { font-family: 'Inter'; src: local('Inter'), url('fonts/turkish-latin/Inter/Inter[opsz,wght].ttf') format('truetype'); font-weight: 100 900; }
+  @font-face { font-family: 'Playfair Display'; src: local('Playfair Display'), url('fonts/turkish-latin/PlayfairDisplay/PlayfairDisplay[wght].ttf') format('truetype'); font-weight: 400 900; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: 'Cairo', sans-serif; color: var(--sam-deep-navy); background: var(--sam-white); line-height: 1.7; }
+  .wrap { max-width: 1120px; margin-inline: auto; padding: 48px 24px 80px; }
+  header { background: var(--sam-sand); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap; padding-block: 56px; }
+  header img { width: min(360px, 80vw); }
+  h1 { font-size: 2.4rem; font-weight: 800; margin: 0; }
+  h2 { font-size: 1.6rem; font-weight: 800; margin: 64px 0 8px; }
+  h2 small { font-family: 'Inter', sans-serif; font-weight: 500; font-size: .9rem; color: #5B6B7C; margin-inline-start: 8px; }
+  p { margin: 0 0 16px; color: #33475B; }
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .tile { border-radius: 16px; padding: 32px; display: grid; place-items: center; min-height: 200px; border: 1px solid #D5DCE3; }
+  .tile img { max-width: 100%; max-height: 150px; }
+  .tile.checker { background: repeating-conic-gradient(#E3E7EB 0 25%, #fff 0 50%) 0 0 / 20px 20px; }
+  .cap { font-family: 'Inter', sans-serif; font-size: .82rem; color: #5B6B7C; margin-top: 8px; direction: ltr; text-align: right; }
+  .swatch { border-radius: 16px; overflow: hidden; border: 1px solid #D5DCE3; }
+  .swatch .chip { height: 120px; }
+  .swatch .meta { padding: 14px 16px; font-family: 'Inter', sans-serif; font-size: .85rem; direction: ltr; text-align: left; }
+  .swatch .meta b { display: block; font-size: 1rem; }
+  .type { border: 1px solid #D5DCE3; border-radius: 16px; padding: 28px; margin-top: 20px; }
+  .type .label { font-family: 'Inter', sans-serif; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--sam-bosphorus-teal); font-weight: 700; }
+  .ar-big { font-family: 'Cairo'; font-weight: 800; font-size: 2.6rem; line-height: 1.3; }
+  .tr { direction: ltr; text-align: left; }
+  .tr-big { font-family: 'Inter'; font-weight: 700; font-size: 2.4rem; line-height: 1.25; }
+  .pf-big { font-family: 'Playfair Display'; font-weight: 700; font-size: 2.8rem; line-height: 1.2; }
+  .weights span { display: inline-block; margin-inline-end: 18px; font-size: 1.2rem; }
+  ul.rules { padding-inline-start: 20px; color: #33475B; }
+  footer { font-family: 'Inter', sans-serif; font-size: .8rem; color: #5B6B7C; border-top: 1px solid #D5DCE3; padding-top: 24px; margin-top: 64px; direction: ltr; text-align: left; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div>
+      <h1>دليل الهوية البصرية</h1>
+      <p>الشعار، الألوان، والخطوط الخاصة بـ <span dir="ltr">Şam Turizm</span></p>
+    </div>
+    <img src="logo/sam-turizm-logo-navy.png" alt="Şam Turizm">
+  </div>
+</header>
+<main class="wrap">
+
+  <h2>الشعار <small>Logo</small></h2>
+  <p>كل الملفات PNG بخلفية شفافة. استخدم الكحلي على الخلفيات الفاتحة، والأبيض على الخلفيات الداكنة أو الصور.</p>
+  <div class="grid">
+    <div><div class="tile checker"><img src="logo/sam-turizm-logo-navy.png" alt="شعار كحلي"></div><div class="cap">sam-turizm-logo-navy.png — primary</div></div>
+    <div><div class="tile" style="background:var(--sam-deep-navy)"><img src="logo/sam-turizm-logo-white.png" alt="شعار أبيض"></div><div class="cap">sam-turizm-logo-white.png</div></div>
+    <div><div class="tile" style="background:var(--sam-cream)"><img src="logo/sam-turizm-logo-deep-navy.png" alt="شعار كحلي داكن"></div><div class="cap">sam-turizm-logo-deep-navy.png</div></div>
+    <div><div class="tile" style="background:var(--sam-bosphorus-teal)"><img src="logo/sam-turizm-logo-white.png" alt="شعار أبيض على فيروزي"></div><div class="cap">white on Bosphorus Teal</div></div>
+    <div><div class="tile checker"><img src="logo/sam-turizm-logo-black.png" alt="شعار أسود"></div><div class="cap">sam-turizm-logo-black.png — print / mono</div></div>
+    <div><div class="tile checker"><img src="logo/sam-turizm-badge-navy.png" alt="الشعار داخل دائرة"></div><div class="cap">sam-turizm-badge-navy.png — avatar 2000×2000</div></div>
+  </div>
+  <ul class="rules">
+    <li>اترك مساحة فارغة حول الشعار لا تقل عن ارتفاع حرف T في كلمة TURİZM.</li>
+    <li>أصغر عرض: 120 بكسل على الشاشة، 30 ملم في الطباعة.</li>
+    <li>لا تمدّ الشعار، ولا تغيّر ألوانه، ولا تضف ظلالاً أو تأثيرات، ولا تعِد كتابته بخط آخر.</li>
+  </ul>
+
+  <h2>الألوان <small>Colours</small></h2>
+  <p>النسبة المقترحة: 60% أبيض وفاتح، 30% كحلي، 10% فيروزي للعناصر المهمة.</p>
+  <div class="grid" id="swatches"></div>
+
+  <h2>الخطوط <small>Typography</small></h2>
+  <div class="type">
+    <div class="label">Arabic — Cairo</div>
+    <div class="ar-big">رحلتك إلى تركيا تبدأ من هنا</div>
+    <p>نصمّم لك رحلات مريحة إلى إسطنبول وطرابزون وبورصة، مع فنادق مختارة وجولات يومية ومرشد يتحدث العربية.</p>
+    <div class="weights"><span style="font-weight:300">خفيف 300</span><span style="font-weight:400">عادي 400</span><span style="font-weight:600">متوسط 600</span><span style="font-weight:800">عريض 800</span></div>
+  </div>
+  <div class="type tr">
+    <div class="label">Turkish / Latin — Inter</div>
+    <div class="tr-big">Şam Turizm ile İstanbul’u keşfedin</div>
+    <p style="font-family:Inter">Günlük turlar, seçkin oteller ve havalimanı transferi. Ş ş İ ı Ğ ğ Ç ç Ö ö Ü ü — 0123456789</p>
+    <div class="weights" style="font-family:Inter"><span style="font-weight:300">Light 300</span><span style="font-weight:400">Regular 400</span><span style="font-weight:600">SemiBold 600</span><span style="font-weight:800">ExtraBold 800</span></div>
+  </div>
+  <div class="type tr">
+    <div class="label">Display — Playfair Display</div>
+    <div class="pf-big">Boğaz’da Gün Batımı</div>
+    <p style="font-family:'Playfair Display'">For large headlines on print, social posts and hero sections.</p>
+  </div>
+
+  <footer>Fonts: Cairo, Inter, Playfair Display — SIL Open Font License (see OFL.txt in each font folder).</footer>
+</main>
+<script>
+  const colors = [
+    ['Şam Navy','#0A3772','10 55 114','91 52 0 55','Logo, primary'],
+    ['Deep Navy / Ink','#0B1F3A','11 31 58','81 47 0 77','Headings, text, dark bg'],
+    ['Bosphorus Teal','#18B7B2','24 183 178','87 0 3 28','Accent, buttons, links'],
+    ['Sky Mist','#AAB7C4','170 183 196','13 7 0 23','Secondary, borders'],
+    ['Sand','#EEF2F5','238 242 245','3 1 0 4','Light sections'],
+    ['Cream','#F7F5EF','247 245 239','0 1 3 3','Warm bg, cards'],
+    ['White','#FFFFFF','255 255 255','0 0 0 0','Base background'],
+  ];
+  document.getElementById('swatches').innerHTML = colors.map(([n,h,r,c,u]) =>
+    `<div class="swatch"><div class="chip" style="background:${h}"></div><div class="meta"><b>${n}</b>${h}<br>RGB ${r}<br>CMYK ${c}<br><span style="color:#5B6B7C">${u}</span></div></div>`).join('');
+</script>
+</body>
+</html>

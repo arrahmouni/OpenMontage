@@ -1,0 +1,124 @@
+{
+  "brand": "Şam Turizm",
+  "colors": [
+    {
+      "id": "sam-navy",
+      "name": "Şam Navy",
+      "hex": "#0A3772",
+      "rgb": [
+        10,
+        55,
+        114
+      ],
+      "cmyk": [
+        91,
+        52,
+        0,
+        55
+      ],
+      "usage": "Logo, primary brand colour"
+    },
+    {
+      "id": "deep-navy",
+      "name": "Deep Navy / Ink",
+      "hex": "#0B1F3A",
+      "rgb": [
+        11,
+        31,
+        58
+      ],
+      "cmyk": [
+        81,
+        47,
+        0,
+        77
+      ],
+      "usage": "Headings, body text, dark backgrounds"
+    },
+    {
+      "id": "bosphorus-teal",
+      "name": "Bosphorus Teal",
+      "hex": "#18B7B2",
+      "rgb": [
+        24,
+        183,
+        178
+      ],
+      "cmyk": [
+        87,
+        0,
+        3,
+        28
+      ],
+      "usage": "Accent, buttons, links, highlights"
+    },
+    {
+      "id": "sky-mist",
+      "name": "Sky Mist",
+      "hex": "#AAB7C4",
+      "rgb": [
+        170,
+        183,
+        196
+      ],
+      "cmyk": [
+        13,
+        7,
+        0,
+        23
+      ],
+      "usage": "Secondary text, borders, icons"
+    },
+    {
+      "id": "sand",
+      "name": "Sand",
+      "hex": "#EEF2F5",
+      "rgb": [
+        238,
+        242,
+        245
+      ],
+      "cmyk": [
+        3,
+        1,
+        0,
+        4
+      ],
+      "usage": "Light section backgrounds"
+    },
+    {
+      "id": "cream",
+      "name": "Cream",
+      "hex": "#F7F5EF",
+      "rgb": [
+        247,
+        245,
+        239
+      ],
+      "cmyk": [
+        0,
+        1,
+        3,
+        3
+      ],
+      "usage": "Warm backgrounds, cards"
+    },
+    {
+      "id": "white",
+      "name": "White",
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "cmyk": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "usage": "Base background, logo on dark"
+    }
+  ]
+}

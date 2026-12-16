@@ -1,0 +1,10 @@
+/* Şam Turizm brand colours */
+:root {
+  --sam-sam-navy: #0A3772; /* Logo, primary brand colour */
+  --sam-deep-navy: #0B1F3A; /* Headings, body text, dark backgrounds */
+  --sam-bosphorus-teal: #18B7B2; /* Accent, buttons, links, highlights */
+  --sam-sky-mist: #AAB7C4; /* Secondary text, borders, icons */
+  --sam-sand: #EEF2F5; /* Light section backgrounds */
+  --sam-cream: #F7F5EF; /* Warm backgrounds, cards */
+  --sam-white: #FFFFFF; /* Base background, logo on dark */
+}
