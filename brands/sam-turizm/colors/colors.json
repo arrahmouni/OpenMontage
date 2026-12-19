@@ -2,25 +2,8 @@
   "brand": "Şam Turizm",
   "colors": [
     {
-      "id": "sam-navy",
-      "name": "Şam Navy",
-      "hex": "#0A3772",
-      "rgb": [
-        10,
-        55,
-        114
-      ],
-      "cmyk": [
-        91,
-        52,
-        0,
-        55
-      ],
-      "usage": "Logo, primary brand colour"
-    },
-    {
       "id": "deep-navy",
-      "name": "Deep Navy / Ink",
+      "name": "Şam Navy (Deep Navy)",
       "hex": "#0B1F3A",
       "rgb": [
         11,
@@ -33,7 +16,7 @@
         0,
         77
       ],
-      "usage": "Headings, body text, dark backgrounds"
+      "usage": "Logo, primary brand colour, headings, body text, dark backgrounds"
     },
     {
       "id": "bosphorus-teal",

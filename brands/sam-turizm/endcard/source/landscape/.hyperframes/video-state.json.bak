@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "e9177389-bc4a-4b0b-90c4-f461fe80e05d",
-  "currentRevision": null,
+  "currentRevision": "37486f44-78b8-4504-968f-5533241db914",
   "pendingChanges": false,
   "files": {
     "assets/cairo-arabic-wght-normal.woff2": {
@@ -37,11 +37,27 @@
       "content": "/Users/ammarrahmouni/.cache/hyperframes/history/e9177389-bc4a-4b0b-90c4-f461fe80e05d/blobs/e0/e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
     },
     "index.html": {
-      "hash": "84590bd9ba721bec09d394f7bfe5a26cdc98c456dd3649d33d057b7dddeb21dd",
-      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/e9177389-bc4a-4b0b-90c4-f461fe80e05d/blobs/84/84590bd9ba721bec09d394f7bfe5a26cdc98c456dd3649d33d057b7dddeb21dd"
+      "hash": "d2f685e9b9686489c472226a04422b5ba859efe68525057bb661bd7a1bb79e6b",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/e9177389-bc4a-4b0b-90c4-f461fe80e05d/blobs/d2/d2f685e9b9686489c472226a04422b5ba859efe68525057bb661bd7a1bb79e6b"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "37486f44-78b8-4504-968f-5533241db914": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797679673497,
+      "endedAt": 1797679673498,
+      "files": {
+        "index.html": {
+          "before": "/Users/ammarrahmouni/.cache/hyperframes/history/e9177389-bc4a-4b0b-90c4-f461fe80e05d/blobs/84/84590bd9ba721bec09d394f7bfe5a26cdc98c456dd3649d33d057b7dddeb21dd",
+          "after": "/Users/ammarrahmouni/.cache/hyperframes/history/e9177389-bc4a-4b0b-90c4-f461fe80e05d/blobs/d2/d2f685e9b9686489c472226a04422b5ba859efe68525057bb661bd7a1bb79e6b"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -54,13 +70,15 @@
   },
   "renders": {
     "latest": {
-      "id": "99101aa4-d34c-449b-b888-9c32d3c1253a",
-      "completedAt": 1797624662314,
+      "id": "1bba8189-a637-4a6b-a4d5-26239f5483ef",
+      "completedAt": 1797679681048,
       "output": "/Users/ammarrahmouni/Projects/OpenMontage/brands/sam-turizm/endcard/endcard-landscape-ar.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "37486f44-78b8-4504-968f-5533241db914"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "37486f44-78b8-4504-968f-5533241db914"
+    ]
   },
   "pendingArtifactCleanup": []
 }
