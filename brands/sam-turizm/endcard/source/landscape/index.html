@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr" data-composition-variables='[
+  {"id":"lang","type":"enum","label":"Language","default":"tr","options":[{"value":"tr","label":"Türkçe"},{"value":"ar","label":"العربية"}]},
+  {"id":"cta","type":"string","label":"CTA line","default":"Yerinizi şimdi ayırtın"},
+  {"id":"wa_label","type":"string","label":"WhatsApp label","default":"WhatsApp&#39;tan yazın"}
+]'>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<title>Şam Turizm — End Card (landscape)</title>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<style>
+  @font-face { font-family:"Inter"; src:url("assets/inter-latin-ext-wght-normal.woff2") format("woff2"); font-weight:100 900; unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family:"Inter"; src:url("assets/inter-latin-wght-normal.woff2") format("woff2"); font-weight:100 900; unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+  @font-face { font-family:"Playfair"; src:url("assets/playfair-display-latin-ext-wght-normal.woff2") format("woff2"); font-weight:400 900; unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+20A0-20C0,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family:"Playfair"; src:url("assets/playfair-display-latin-wght-normal.woff2") format("woff2"); font-weight:400 900; unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212,U+FEFF,U+FFFD; }
+  @font-face { font-family:"Cairo"; src:url("assets/cairo-arabic-wght-normal.woff2") format("woff2"); font-weight:200 1000; unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC; }
+  @font-face { font-family:"Cairo"; src:url("assets/cairo-latin-wght-normal.woff2") format("woff2"); font-weight:200 1000; unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F; }
+
+  html, body { margin:0; background:#0B1F3A; }
+  body { font-family:"Inter", system-ui, sans-serif; color:#fff; }
+  #root { position:relative; width:1920px; height:1080px; overflow:hidden; }
+  #card { position:absolute; inset:0; }
+  #bg { position:absolute; inset:0; background:
+      radial-gradient(760px 620px at 28% 45%, rgba(24,183,178,0.20), transparent 70%),
+      linear-gradient(120deg, #0A3772 0%, #0B1F3A 100%); }
+  .ring { position:absolute; border-radius:50%; border:2px solid rgba(170,183,196,0.12); }
+  #r1 { width:1300px; height:1300px; left:-420px; top:-300px; }
+  #r2 { width:900px; height:900px; left:1400px; top:520px; border-color:rgba(24,183,178,0.16); }
+
+  #col { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; gap:90px; }
+  .half { display:flex; flex-direction:column; align-items:center; }
+  #divider { width:4px; height:560px; border-radius:4px; background:rgba(24,183,178,0.5); }
+  #logo { width:520px; height:281px; }
+  #logo img { width:520px; display:block; }
+  #line { width:110px; height:6px; border-radius:4px; background:#18B7B2; margin:44px 0 34px; }
+  #cta { font-family:"Playfair", serif; font-weight:700; font-size:70px; line-height:1.15; text-align:center; max-width:720px; }
+  html[lang="ar"] #cta { font-family:"Cairo", sans-serif; font-weight:800; font-size:88px; }
+
+  /* WhatsApp — the hero contact */
+  #wa { position:relative; margin-top:0; width:880px; height:240px; border-radius:44px; background:#25D366;
+        display:flex; align-items:center; gap:30px; padding:0 44px; box-sizing:border-box;
+        box-shadow:0 30px 80px rgba(0,0,0,0.35), inset 0 0 0 3px rgba(255,255,255,0.18); }
+  #wa-pulse { position:absolute; inset:-3px; border-radius:46px; border:5px solid #25D366; opacity:0; }
+  #wa-icon { flex:0 0 124px; width:124px; height:124px; border-radius:50%; background:#fff; display:flex; align-items:center; justify-content:center; }
+  #wa-icon svg { width:82px; height:82px; display:block; }
+  #wa-text { display:flex; flex-direction:column; gap:4px; }
+  #wa-label { font-weight:700; font-size:34px; color:rgba(255,255,255,0.92); }
+  html[lang="ar"] #wa-label { font-family:"Cairo", sans-serif; font-size:38px; }
+  #wa-num { font-weight:800; font-size:68px; letter-spacing:0.5px; color:#fff; white-space:nowrap; direction:ltr; }
+
+  #url { margin-top:56px; font-weight:800; font-size:46px; color:#0B1F3A; background:#18B7B2; padding:16px 44px; border-radius:999px; direction:ltr; }
+
+  #social { margin-top:56px; display:flex; gap:22px; justify-content:center; }
+  .so { display:flex; align-items:center; gap:12px; padding:14px 22px 14px 14px; border-radius:999px;
+        background:rgba(255,255,255,0.08); border:1.5px solid rgba(170,183,196,0.30); direction:ltr; }
+  .so i { display:flex; align-items:center; justify-content:center; width:52px; height:52px; border-radius:50%; background:#fff; }
+  .so svg { width:30px; height:30px; display:block; }
+  .so span { font-weight:600; font-size:28px; color:#EEF2F5; white-space:nowrap; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="endcard" data-width="1920" data-height="1080" data-duration="4">
+  <section id="card" class="clip" data-start="0" data-duration="4" data-track-index="0">
+    <div id="bg"></div>
+    <div id="r1" class="ring"></div>
+    <div id="r2" class="ring"></div>
+    <div id="col">
+     <div class="half" id="left">
+      <div id="logo"><img src="assets/logo-white.png" alt="Şam Turizm" /></div>
+      <div id="line"></div>
+      <div id="cta">Yerinizi şimdi ayırtın</div>
+     </div>
+     <div id="divider"></div>
+     <div class="half" id="right">
+      <div id="wa">
+        <div id="wa-pulse"></div>
+        <div id="wa-icon"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg></div>
+        <div id="wa-text"><div id="wa-label">WhatsApp'tan yazın</div><div id="wa-num">+90 537 790 94 54</div></div>
+      </div>
+      <div id="url">samturizmtr.com</div>
+      <div id="social">
+        <div class="so" id="so1"><i><svg viewBox="0 0 24 24" fill="none" stroke="#0A3772" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.1" fill="#0A3772"/></svg></i><span>@samturizmtr</span></div>
+        <div class="so" id="so2"><i><svg viewBox="0 0 24 24" fill="#0A3772"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-2.6-2.6c.3 0 .5 0 .8.1V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"/></svg></i><span>@sam.turizm</span></div>
+        <div class="so" id="so3"><i><svg viewBox="0 0 24 24" fill="#0A3772"><path d="M14 8.5V6.8c0-.8.2-1.3 1.4-1.3H17V2.6c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v1.9H8v3.2h2.6V21H14v-9.3h2.6l.4-3.2z"/></svg></i><span>Şam Turizm</span></div>
+      </div>
+     </div>
+    </div>
+  </section>
+</div>
+<script>
+  window.__timelines = window.__timelines || {};
+  const v = (window.__hyperframes && window.__hyperframes.getVariables) ? window.__hyperframes.getVariables() : {};
+  const lang = v.lang || "tr";
+  document.documentElement.lang = lang;
+  const ctaEl = document.getElementById("cta"), waL = document.getElementById("wa-label");
+  ctaEl.textContent = v.cta || "Yerinizi şimdi ayırtın";
+  waL.textContent = v.wa_label || "WhatsApp'tan yazın";
+  if (lang === "ar") { ctaEl.dir = "rtl"; waL.dir = "rtl"; document.getElementById("wa-text").style.alignItems = "flex-start"; }
+
+  const tl = gsap.timeline({ paused: true });
+  const E = "power3.out";
+  tl.fromTo("#bg", { opacity: 0.6 }, { opacity: 1, duration: 0.6 }, 0);
+  tl.to("#r1", { rotation: 12, duration: 4, ease: "none" }, 0);
+  tl.to("#r2", { rotation: -12, duration: 4, ease: "none" }, 0);
+  tl.fromTo("#logo", { opacity: 0, y: 30, scale: 0.94 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: E }, 0.05);
+  tl.fromTo("#divider", { scaleY: 0 }, { scaleY: 1, duration: 0.6, ease: E }, 0.2);
+  tl.fromTo("#line", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: E }, 0.35);
+  tl.fromTo("#cta", { opacity: 0, y: 26 }, { opacity: 1, y: 0, duration: 0.5, ease: E }, 0.45);
+  tl.fromTo("#wa", { opacity: 0, y: 40, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.6, ease: "back.out(1.6)" }, 0.7);
+  tl.fromTo("#wa-pulse", { opacity: 0.9, scale: 1 }, { opacity: 0, scale: 1.12, duration: 0.9, ease: "power2.out", repeat: 1, repeatDelay: 0.5 }, 1.35);
+  tl.fromTo("#url", { opacity: 0, y: 22 }, { opacity: 1, y: 0, duration: 0.45, ease: E }, 0.95);
+  tl.fromTo(".so", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.45, ease: E, stagger: 0.08 }, 1.1);
+  window.__timelines["endcard"] = tl;
+</script>
+</body>
+</html>

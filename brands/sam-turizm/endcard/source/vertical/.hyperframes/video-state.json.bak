@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "historyId": "746b242a-6fef-4162-8111-e8fbdfce3071",
+  "currentRevision": "1c8fccb5-a7c9-4e68-9d31-1ee067a83fb1",
+  "pendingChanges": false,
+  "files": {
+    "assets/cairo-arabic-wght-normal.woff2": {
+      "hash": "748022f50c427456ad66031e855349be3448ee1f05a5f1eb59574ebe0c686749",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/74/748022f50c427456ad66031e855349be3448ee1f05a5f1eb59574ebe0c686749"
+    },
+    "assets/cairo-latin-ext-wght-normal.woff2": {
+      "hash": "da6ada83c3a87c2f0211325dc0a123702e1d4a940958b3e943ac4f37b31d5371",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/da/da6ada83c3a87c2f0211325dc0a123702e1d4a940958b3e943ac4f37b31d5371"
+    },
+    "assets/cairo-latin-wght-normal.woff2": {
+      "hash": "82c13cbd1352d76e97c3d335caa912ae68fecdc3949a43cf8d149eb892384c1b",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/82/82c13cbd1352d76e97c3d335caa912ae68fecdc3949a43cf8d149eb892384c1b"
+    },
+    "assets/inter-latin-ext-wght-normal.woff2": {
+      "hash": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/34/34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956"
+    },
+    "assets/inter-latin-wght-normal.woff2": {
+      "hash": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/31/3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+    },
+    "assets/logo-white.png": {
+      "hash": "7ed5465b4ad59586421aeef9724ce384e2f6e491c96a144d656b4203864655aa",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/7e/7ed5465b4ad59586421aeef9724ce384e2f6e491c96a144d656b4203864655aa"
+    },
+    "assets/playfair-display-latin-ext-wght-normal.woff2": {
+      "hash": "42898ad49a6b23f32b109243e1df596edf831015ed685f429e4dafbb181d599d",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/42/42898ad49a6b23f32b109243e1df596edf831015ed685f429e4dafbb181d599d"
+    },
+    "assets/playfair-display-latin-wght-normal.woff2": {
+      "hash": "e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/e0/e0c764a8e9e1cce92163c55bac4b2ad6cd4cf8c696ce2289ab5c41565e65b7e2"
+    },
+    "index.html": {
+      "hash": "d5c51f052f8dcb120b6d3e7d1498861c69fa2a200f9bc5c22baf7cba55fbce49",
+      "content": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/d5/d5c51f052f8dcb120b6d3e7d1498861c69fa2a200f9bc5c22baf7cba55fbce49"
+    }
+  },
+  "revisions": {
+    "1c8fccb5-a7c9-4e68-9d31-1ee067a83fb1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797624629285,
+      "endedAt": 1797624629286,
+      "files": {
+        "index.html": {
+          "before": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/b2/b2ed3bb4e086c52613b8118e09dc33ebc5f51e87b0277a1e943a1f62b38d3ec4",
+          "after": "/Users/ammarrahmouni/.cache/hyperframes/history/746b242a-6fef-4162-8111-e8fbdfce3071/blobs/d5/d5c51f052f8dcb120b6d3e7d1498861c69fa2a200f9bc5c22baf7cba55fbce49"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "d49c8c15-9155-4174-b3bb-27a40e3d7f81",
+      "completedAt": 1797624636826,
+      "output": "/Users/ammarrahmouni/Projects/OpenMontage/brands/sam-turizm/endcard/endcard-vertical-ar.mp4",
+      "status": "completed",
+      "revision": "1c8fccb5-a7c9-4e68-9d31-1ee067a83fb1"
+    },
+    "retainedRevisions": [
+      "1c8fccb5-a7c9-4e68-9d31-1ee067a83fb1"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

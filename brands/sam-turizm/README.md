@@ -5,7 +5,7 @@
 ## محتويات المجلد
 
 ```
-brand/
+brands/sam-turizm/
 ├── brand-guide.html          دليل الهوية المرئي (الشعارات + الألوان + الخطوط)
 ├── logo/                     الشعار PNG بخلفية شفافة
 │   ├── sam-turizm-logo-navy.png        الشعار الأساسي (كحلي)
@@ -26,6 +26,7 @@ brand/
     ├── arabic/                         الخط العربي: Cairo
     ├── turkish-latin/                  الخط التركي/اللاتيني: Inter + Playfair Display
     └── web/                            ملفات woff2 المستخدمة في الموقع
+└── endcard/                            بطاقة الختام الموحّدة لكل الفيديوهات (MP4 عمودي/أفقي، تركي/عربي) — اقرأ endcard/README.md
 ```
 
 ## الشعار

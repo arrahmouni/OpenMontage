@@ -67,5 +67,5 @@
 
 - **محرك التركيب:** Remotion، لأن النص العربي يحتاج محرك متصفح، ومسار `documentary-montage` مبني على Remotion. HyperFrames غير مدعوم في هذا المسار.
 - **النصوص:** خط Cairo، `direction: rtl`. قبل التصدير الكامل: 3 صور ثابتة للتحقق من الحروف العربية.
-- **المخرج:** `output/2027-01-syria-4days-semester-break-reel-v1.mp4`
+- **المخرج:** `output/sam-turizm/2027-01-syria-4days-semester-break-reel-v1.mp4`
 - **التكلفة:** ~0 دولار (Google TTS ضمن الحصة المجانية، وPixabay وWikimedia مجانيان).
